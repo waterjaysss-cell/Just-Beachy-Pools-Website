@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Just Beachy Pools — residential pool cleaning, repair, and equipment installation serving Spring Hill, Hudson, Land O'Lakes and all of Pasco County, FL." />
+  <title>Just Beachy Pools — Residential Pool Cleaning Services You Can Trust</title>
+
+  <!-- Google Fonts: Poppins (body) + Pacifico (logo script) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- =====================================================================
+       1. TOP UTILITY BAR
+       ===================================================================== -->
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <div class="utility-bar__contact">
+        <a href="tel:3522963583" class="utility-bar__link"><i class="fa-solid fa-phone"></i> (352) 296-3583</a>
+        <a href="mailto:office@justbeachypools.com" class="utility-bar__link"><i class="fa-solid fa-envelope"></i> office@justbeachypools.com</a>
+      </div>
+      <div class="utility-bar__social">
+        <a href="#" aria-label="Facebook" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       2. MAIN NAVIGATION (sticky)
+       ===================================================================== -->
+  <header class="nav" id="mainNav">
+    <div class="container nav__inner">
+      <a href="#" class="brand" aria-label="Just Beachy Pools home">
+        <span class="brand__badge" aria-hidden="true">
+          <!-- Inline SVG: circular logo (palm + island + sunset) -->
+          <svg viewBox="0 0 64 64" width="56" height="56">
+            <defs>
+              <radialGradient id="sky" cx="50%" cy="40%" r="60%">
+                <stop offset="0%" stop-color="#FFD58A"/>
+                <stop offset="55%" stop-color="#F2862F"/>
+                <stop offset="100%" stop-color="#1E78C2"/>
+              </radialGradient>
+              <linearGradient id="water" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0%" stop-color="#1E78C2"/>
+                <stop offset="100%" stop-color="#0E4F8C"/>
+              </linearGradient>
+            </defs>
+            <circle cx="32" cy="32" r="30" fill="url(#sky)" stroke="#fff" stroke-width="2"/>
+            <circle cx="44" cy="26" r="6" fill="#FFE3A3"/>
+            <path d="M0 44 Q16 36 32 44 T64 44 V64 H0 Z" fill="url(#water)"/>
+            <ellipse cx="18" cy="44" rx="9" ry="2" fill="#E8C77C"/>
+            <g stroke="#0E4F8C" stroke-width="1.6" fill="none" stroke-linecap="round">
+              <path d="M18 44 L18 30"/>
+              <path d="M18 30 Q11 27 8 30"/>
+              <path d="M18 30 Q25 27 28 30"/>
+              <path d="M18 30 Q15 24 12 22"/>
+              <path d="M18 30 Q21 24 24 22"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand__wordmark">Just Beachy Pools</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__menu" id="navMenu">
+        <ul>
+          <li><a href="#about">About <i class="fa-solid fa-chevron-down tiny"></i></a></li>
+          <li><a href="#services">Services <i class="fa-solid fa-chevron-down tiny"></i></a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#careers">Careers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#quote" class="btn btn--orange nav__cta">Schedule Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       3. HERO
+       ===================================================================== -->
+  <section class="hero" id="home">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <span class="pill pill--blue"><i class="fa-solid fa-droplet"></i> YOUR PROFESSIONAL POOL SERVICES</span>
+
+        <h1 class="hero__title">
+          Residential Pool
+          <span class="swoosh-wrap">
+            Cleaning Services
+            <!-- Hand-drawn orange swoosh underline -->
+            <svg class="swoosh" viewBox="0 0 360 22" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M2 14 C 60 2, 140 22, 220 8 S 340 18, 358 6" stroke="#F2862F" stroke-width="5" fill="none" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <br/>
+          You Can Trust
+        </h1>
+
+        <p class="hero__muted">WE OFFER POOL SERVICES IN SPRING HILL, HUDSON, LAND O'LAKES AND ALL OF PASCO COUNTY</p>
+        <p class="hero__muted">ALL-INCLUSIVE POOL CLEANING SERVICE STARTING AT $125/MONTH</p>
+
+        <a href="#quote" class="btn btn--orange btn--lg">Schedule Free Estimate <i class="fa-solid fa-arrow-right"></i></a>
+
+        <div class="trust-row">
+          <div class="trust-row__item">
+            <span class="trust-row__logo"><i class="fa-brands fa-google"></i></span>
+            <div><strong>Google Reviews</strong><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div></div>
+          </div>
+          <div class="trust-row__item">
+            <span class="trust-row__logo trust-row__logo--yelp"><i class="fa-brands fa-yelp"></i></span>
+            <div><strong>Yelp</strong><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div></div>
+          </div>
+          <div class="trust-row__item">
+            <span class="trust-row__logo trust-row__logo--fb"><i class="fa-brands fa-facebook-f"></i></span>
+            <div><strong>Facebook</strong><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Translucent glass quote form -->
+      <aside class="quote-card" id="quote">
+        <h2 class="quote-card__title">GET YOUR POOL SERVICE QUOTE</h2>
+        <form class="quote-form" onsubmit="event.preventDefault(); alert('Form is a demo placeholder.');">
+          <div class="grid grid--2">
+            <label class="field"><span>First Name</span><input type="text" name="first" required></label>
+            <label class="field"><span>Last Name</span><input type="text" name="last" required></label>
+          </div>
+          <label class="field"><span>Phone</span>
+            <div class="phone-input">
+              <span class="phone-input__flag" aria-hidden="true">
+                <svg viewBox="0 0 24 16" width="24" height="16"><rect width="24" height="16" fill="#B22234"/><g fill="#fff"><rect y="1.23" width="24" height="1.23"/><rect y="3.69" width="24" height="1.23"/><rect y="6.15" width="24" height="1.23"/><rect y="8.62" width="24" height="1.23"/><rect y="11.08" width="24" height="1.23"/><rect y="13.54" width="24" height="1.23"/></g><rect width="10" height="8.62" fill="#3C3B6E"/></svg>
+                <span>+1</span> <i class="fa-solid fa-caret-down"></i>
+              </span>
+              <input type="tel" name="phone" placeholder="(555) 000-0000" required>
+            </div>
+          </label>
+          <label class="field"><span>Email</span><input type="email" name="email" required></label>
+          <label class="field"><span>Address Line 1</span><input type="text" name="addr1"></label>
+          <label class="field"><span>Address Line 2</span><input type="text" name="addr2"></label>
+          <div class="grid grid--3">
+            <label class="field"><span>City</span><input type="text" name="city"></label>
+            <label class="field"><span>State</span>
+              <select name="state">
+                <option>Florida</option>
+                <option>Alabama</option>
+                <option>Georgia</option>
+                <option>Texas</option>
+              </select>
+            </label>
+            <label class="field"><span>Zip Code</span><input type="text" name="zip" inputmode="numeric"></label>
+          </div>
+          <label class="consent">
+            <input type="checkbox" required>
+            <span><strong>Communication Consent.</strong> By checking this box, you agree to receive SMS and email communications from Just Beachy Pools. Message and data rates may apply. Reply STOP to opt out.</span>
+          </label>
+          <button type="submit" class="btn btn--blue btn--sm">Submit</button>
+        </form>
+      </aside>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4. WHAT WE DO BEST
+       ===================================================================== -->
+  <section class="section best" id="about">
+    <div class="container split">
+      <div class="split__copy">
+        <span class="eyebrow">WHAT WE DO BEST</span>
+        <h2 class="h2-orange">CRYSTAL CLEAR POOLS YEAR ROUND</h2>
+        <p>Just Beachy Pools is a family-owned residential pool service company based in Spring Hill, Florida. We specialize in keeping your backyard oasis sparkling, balanced, and ready to enjoy all year long — without the hassle. From weekly cleaning to repairs and full-scale equipment installations, we treat every pool like it's our own.</p>
+
+        <ul class="checklist">
+          <li><i class="fa-solid fa-check"></i> Residential Pool Service</li>
+          <li><i class="fa-solid fa-check"></i> Pool Equipment Repairs</li>
+          <li><i class="fa-solid fa-check"></i> New Equipment Installation</li>
+          <li><i class="fa-solid fa-check"></i> Green Pool Treatment</li>
+        </ul>
+
+        <a href="#about" class="btn btn--orange">Learn More About Just Beachy Pools</a>
+      </div>
+
+      <div class="split__media">
+        <div class="best-photo">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=900&q=70" alt="Girl with pink flamingo float in a clear backyard pool"/>
+          <span class="best-photo__badge" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="92" height="92">
+              <circle cx="32" cy="32" r="30" fill="#1E78C2" stroke="#fff" stroke-width="3"/>
+              <circle cx="44" cy="24" r="5" fill="#FFE3A3"/>
+              <path d="M0 44 Q16 36 32 44 T64 44 V64 H0 Z" fill="#0E4F8C"/>
+              <ellipse cx="20" cy="44" rx="9" ry="2" fill="#E8C77C"/>
+              <g stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round">
+                <path d="M20 44 L20 30"/><path d="M20 30 Q13 27 10 30"/><path d="M20 30 Q27 27 30 30"/><path d="M20 30 Q17 24 14 22"/><path d="M20 30 Q23 24 26 22"/>
+              </g>
+            </svg>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. TRUSTED POOL SERVICE PARTNER (3-step)
+       ===================================================================== -->
+  <section class="partner">
+    <div class="partner__bg" aria-hidden="true"></div>
+    <div class="partner__overlay" aria-hidden="true"></div>
+    <div class="container partner__inner">
+      <h2 class="h2-white">Your Trusted Pool Service Partner</h2>
+      <p class="lead-white">It's easy to get started with Just Beachy Pools.</p>
+
+      <div class="step-grid">
+        <article class="step-card">
+          <span class="step-card__icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+          <h3>Schedule Inspection</h3>
+          <p>Book a free on-site visit. We'll review your equipment, water chemistry, and pool condition.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-card__icon"><i class="fa-solid fa-water"></i></span>
+          <h3>Get Weekly Service</h3>
+          <p>Our techs clean, balance, and inspect your pool weekly so it stays crystal clear year round.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-card__icon"><i class="fa-solid fa-shield-halved"></i></span>
+          <h3>Enjoy Your Pool</h3>
+          <p>Sit back and relax. We handle the maintenance — you and your family get the swim time.</p>
+        </article>
+      </div>
+
+      <a href="#quote" class="btn btn--orange btn--lg center-btn">Schedule Free Estimate</a>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       6. REVIEWS — "Our Clients Love Us!"
+       ===================================================================== -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <h2 class="h2-blue center">Our Clients Love Us!</h2>
+
+      <div class="badge-row">
+        <div class="badge-pill"><i class="fa-brands fa-google"></i> Google Reviews</div>
+        <div class="badge-pill"><i class="fa-brands fa-yelp"></i> Yelp</div>
+        <div class="badge-pill"><i class="fa-brands fa-facebook-f"></i> Facebook</div>
+        <div class="badge-pill badge-pill--bbb">BBB <strong>A+</strong> Accredited</div>
+      </div>
+
+      <div class="reviews__layout">
+        <aside class="reviews__sidebar">
+          <h3>Excellent</h3>
+          <p class="reviews__sidebar-brand">Just Beachy Pools</p>
+          <div class="reviews__rating">
+            <span class="reviews__num">4.3</span>
+            <div class="stars stars--lg">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+          </div>
+          <p class="reviews__count">Based on 15 reviews</p>
+          <a href="#" class="link-arrow">See all reviews <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#" class="link-arrow">Review us on Google <i class="fa-solid fa-arrow-right"></i></a>
+        </aside>
+
+        <div class="reviews__carousel">
+          <div class="reviews__track" id="reviewsTrack">
+            <!-- Cards generated below; carousel JS controls translateX -->
+            <article class="review-card">
+              <div class="review-card__head">
+                <span class="avatar" style="background:#F2862F">JM</span>
+                <div><strong>Jennifer M.</strong><small>2 weeks ago</small></div>
+                <span class="google-mark" aria-hidden="true"><i class="fa-brands fa-google"></i></span>
+              </div>
+              <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>Switched to Just Beachy after a string of unreliable pool guys. Same tech every week, water is gorgeous, and they actually call back. Worth every penny.</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__head">
+                <span class="avatar" style="background:#1E78C2">RT</span>
+                <div><strong>Ricky T.</strong><small>1 month ago</small></div>
+                <span class="google-mark" aria-hidden="true"><i class="fa-brands fa-google"></i></span>
+              </div>
+              <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>Pool was green when we bought the house. Just Beachy had it crystal clear in under a week and rebuilt our pump for less than the other quote. Friendly, no surprises.</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__head">
+                <span class="avatar" style="background:#0E4F8C">SP</span>
+                <div><strong>Sarah P.</strong><small>3 weeks ago</small></div>
+                <span class="google-mark" aria-hidden="true"><i class="fa-brands fa-google"></i></span>
+              </div>
+              <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>Honest pricing and they explain everything. Our screen enclosure heats things up fast in summer and they keep the chemistry balanced through every spike. Highly recommend.</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__head">
+                <span class="avatar" style="background:#F2862F">DW</span>
+                <div><strong>Derek W.</strong><small>5 days ago</small></div>
+                <span class="google-mark" aria-hidden="true"><i class="fa-brands fa-google"></i></span>
+              </div>
+              <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>Installed a new variable-speed pump for us. Quiet, efficient, and the install was clean. The crew respected the yard and even cleaned up the equipment pad on their way out.</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__head">
+                <span class="avatar" style="background:#1E78C2">AL</span>
+                <div><strong>Alicia L.</strong><small>2 months ago</small></div>
+                <span class="google-mark" aria-hidden="true"><i class="fa-brands fa-google"></i></span>
+              </div>
+              <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>They were on time, professional, and incredibly thorough. After their first visit our salt cell was reading correctly and the water clarity was night and day. Five stars.</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__head">
+                <span class="avatar" style="background:#0E4F8C">BC</span>
+                <div><strong>Brian C.</strong><small>6 weeks ago</small></div>
+                <span class="google-mark" aria-hidden="true"><i class="fa-brands fa-google"></i></span>
+              </div>
+              <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>Great team. The weekly reports they send with the chemistry levels are a nice touch and let me see exactly what they're doing for my pool every visit.</p>
+            </article>
+          </div>
+
+          <div class="reviews__dots" id="reviewsDots"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       7. TRUST BANNER (underwater bg)
+       ===================================================================== -->
+  <section class="trust-banner">
+    <div class="trust-banner__bg" aria-hidden="true"></div>
+    <div class="trust-banner__overlay" aria-hidden="true"></div>
+    <div class="container trust-banner__inner">
+      <h2 class="h2-white">Trusted by 100+ homes throughout Spring Hill and neighboring cities.</h2>
+      <p class="lead-white">We treat every customer like family. When you call, you get a real person. When we show up, you get the same friendly tech, every week.</p>
+      <div class="trust-banner__logos">
+        <span><i class="fa-brands fa-google"></i> Google</span>
+        <span><i class="fa-brands fa-yelp"></i> Yelp</span>
+        <span><i class="fa-brands fa-facebook-f"></i> Facebook</span>
+      </div>
+      <a href="#reviews" class="btn btn--white">Read Our Reviews</a>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       8. SPECIALIZED POOL SERVICES (6-card grid)
+       ===================================================================== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <h2 class="h2-blue center">Specialized Pool Services To Meet Your Demands</h2>
+      <p class="lead center">From weekly maintenance to brand-new equipment installs, we offer every service your pool needs to stay clean, healthy, and worry-free.</p>
+
+      <div class="services__grid">
+        <article class="service-card">
+          <div class="service-card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=600&q=70" alt="Weekly pool service"/>
+            <span class="check-badge"><i class="fa-solid fa-check"></i></span>
+          </div>
+          <div class="service-card__body">
+            <h3>Weekly Service</h3>
+            <p>Skim, brush, vacuum, chemistry balance, and equipment check — every week, by the same tech.</p>
+            <a href="#" class="link-orange">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&q=70" alt="Equipment repair"/>
+            <span class="check-badge"><i class="fa-solid fa-check"></i></span>
+          </div>
+          <div class="service-card__body">
+            <h3>Equipment Repairs</h3>
+            <p>Pumps, filters, heaters, salt cells, and automation systems — diagnosed and repaired fast.</p>
+            <a href="#" class="link-orange">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?auto=format&fit=crop&w=600&q=70" alt="New equipment installations"/>
+            <span class="check-badge"><i class="fa-solid fa-check"></i></span>
+          </div>
+          <div class="service-card__body">
+            <h3>New Installations</h3>
+            <p>Variable-speed pumps, LED lighting, automation, salt systems, and heaters — installed clean and warrantied.</p>
+            <a href="#" class="link-orange">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=600&q=70" alt="Green to clean treatment"/>
+            <span class="check-badge"><i class="fa-solid fa-check"></i></span>
+          </div>
+          <div class="service-card__body">
+            <h3>Green To Clean</h3>
+            <p>Algae-ridden pool? We'll restore clarity in 3–7 days with a deep chemical and equipment reset.</p>
+            <a href="#" class="link-orange">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1559554498-7c4d6b65eba9?auto=format&fit=crop&w=600&q=70" alt="Chemicals only service"/>
+            <span class="check-badge"><i class="fa-solid fa-check"></i></span>
+          </div>
+          <div class="service-card__body">
+            <h3>Chemicals Only</h3>
+            <p>Already cleaning your own pool? We handle the chemistry weekly so you stay balanced year-round.</p>
+            <a href="#" class="link-orange">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1604147495798-57beb5d6af73?auto=format&fit=crop&w=600&q=70" alt="Pool drain and startup"/>
+            <span class="check-badge"><i class="fa-solid fa-check"></i></span>
+          </div>
+          <div class="service-card__body">
+            <h3>Pool Drain & Start-Ups</h3>
+            <p>Acid-wash, drain, refill, and full start-up service for new construction or upgraded surfaces.</p>
+            <a href="#" class="link-orange">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       9. BRAND LOGOS STRIP — We Are Experts With
+       ===================================================================== -->
+  <section class="brand-strip">
+    <div class="container">
+      <h3 class="h3-blue center">We Are Experts With:</h3>
+      <div class="brand-strip__logos">
+        <!-- Inline-text logos styled to look like brand wordmarks -->
+        <div class="brand-logo"><span style="font-family:'Poppins'; font-weight:800; letter-spacing:.04em;">HAYWARD<sup>®</sup></span></div>
+        <div class="brand-logo"><span style="font-family:'Poppins'; font-weight:800; font-style:italic;">Jandy<span style="color:#F2862F;">.</span></span></div>
+        <div class="brand-logo"><span style="font-family:'Poppins'; font-weight:800;">PENTAIR</span></div>
+        <div class="brand-logo"><span style="font-family:'Poppins'; font-weight:700; letter-spacing:.18em;">ZODIAC</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       10. WHY CHOOSE US
+       ===================================================================== -->
+  <section class="why">
+    <div class="why__bg" aria-hidden="true"></div>
+    <div class="why__overlay" aria-hidden="true"></div>
+    <div class="container why__inner">
+      <div class="why__copy">
+        <span class="eyebrow eyebrow--white">WHY CHOOSE US</span>
+        <h2 class="h2-orange">Experience the Just Beachy Difference To Pool Service</h2>
+        <p class="lead-white">We're not the biggest pool service in Pasco County — we're the most consistent. Same techs, transparent pricing, and equipment expertise from people who actually love what they do.</p>
+      </div>
+      <div class="why__grid">
+        <article class="why-card">
+          <span class="why-card__icon"><i class="fa-solid fa-angles-right"></i></span>
+          <h3>Experience and Expertise</h3>
+          <p>Decades of combined pool service experience across residential and commercial systems.</p>
+        </article>
+        <article class="why-card">
+          <span class="why-card__icon"><i class="fa-solid fa-angles-right"></i></span>
+          <h3>Proven Track Record</h3>
+          <p>Hundreds of happy Pasco County homes — and the five-star reviews to back it up.</p>
+        </article>
+        <article class="why-card">
+          <span class="why-card__icon"><i class="fa-solid fa-angles-right"></i></span>
+          <h3>Quality and Reliability</h3>
+          <p>Same friendly tech, every week. Reliable schedule, premium chemicals, no shortcuts.</p>
+        </article>
+        <article class="why-card">
+          <span class="why-card__icon"><i class="fa-solid fa-angles-right"></i></span>
+          <h3>Premium Support</h3>
+          <p>Call our office and you'll talk to a real person. We respond fast and solve problems faster.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       11. SERVICE AREAS
+       ===================================================================== -->
+  <section class="section areas">
+    <div class="container split">
+      <div class="split__copy">
+        <h2 class="h2-blue">Our Service Areas</h2>
+        <ul class="areas__list">
+          <li><i class="fa-solid fa-location-dot"></i> Spring Hill</li>
+          <li><i class="fa-solid fa-location-dot"></i> Hudson</li>
+          <li><i class="fa-solid fa-location-dot"></i> Shady Hills</li>
+          <li><i class="fa-solid fa-location-dot"></i> New Port Richey</li>
+          <li><i class="fa-solid fa-location-dot"></i> Angeline</li>
+          <li><i class="fa-solid fa-location-dot"></i> River Ridge</li>
+          <li><i class="fa-solid fa-location-dot"></i> Hudson Beach</li>
+          <li><i class="fa-solid fa-location-dot"></i> Land O'Lakes</li>
+          <li><i class="fa-solid fa-location-dot"></i> Port Richey</li>
+          <li><i class="fa-solid fa-location-dot"></i> Dade City</li>
+          <li><i class="fa-solid fa-location-dot"></i> Odessa</li>
+          <li><i class="fa-solid fa-location-dot"></i> Brooksville</li>
+          <li><i class="fa-solid fa-location-dot"></i> Hernando Beach</li>
+          <li><i class="fa-solid fa-location-dot"></i> And More!</li>
+        </ul>
+      </div>
+      <div class="split__media">
+        <iframe
+          class="areas__map"
+          src="https://www.google.com/maps?q=Pasco+County,+FL&output=embed"
+          title="Service map of Pasco County, FL"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       12. FAQ — Got Questions?
+       ===================================================================== -->
+  <section class="faq">
+    <div class="faq__bg" aria-hidden="true"></div>
+    <div class="container faq__inner">
+      <h2 class="h2-blue center">Got Questions?</h2>
+      <p class="lead center">We've answered the most common ones below. Still don't see what you're looking for? Reach out — we love talking pools.</p>
+
+      <div class="faq__grid">
+        <div class="faq__col">
+          <details class="faq-item" open>
+            <summary>What areas do you serve?</summary>
+            <div class="faq-item__body">We serve all of Pasco County and surrounding areas including Spring Hill, Hudson, Land O'Lakes, New Port Richey, Brooksville, Dade City, Odessa, and Hernando Beach.</div>
+          </details>
+          <details class="faq-item">
+            <summary>What's included in your Full Service plan?</summary>
+            <div class="faq-item__body">Weekly skim, brush, vacuum, filter check, water testing, full chemical balance, and a written report of every visit.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Do you offer chemical-only service?</summary>
+            <div class="faq-item__body">Yes — perfect for DIY pool owners. We handle the chemistry weekly while you handle the rest.</div>
+          </details>
+          <details class="faq-item">
+            <summary>What is the "Green to Clean" service?</summary>
+            <div class="faq-item__body">An intensive multi-day treatment to restore an algae-ridden pool to clear, swimmable water using premium shock and clarifiers.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Do you provide start-up services for new construction & upgraded pools?</summary>
+            <div class="faq-item__body">Absolutely. We handle the chemical start-up for plaster, pebble, and resurfaced pools so the finish cures properly.</div>
+          </details>
+        </div>
+        <div class="faq__col">
+          <details class="faq-item" open>
+            <summary>How much does weekly service cost?</summary>
+            <div class="faq-item__body">All-inclusive weekly service starts at $125/month, with pricing based on pool size, equipment, and frequency.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Can you repair or install pool equipment?</summary>
+            <div class="faq-item__body">Yes — pumps, filters, heaters, salt cells, automation, and lighting. We're certified with Hayward, Jandy, Pentair, and Zodiac.</div>
+          </details>
+          <details class="faq-item">
+            <summary>What does your Drain & Clean service include?</summary>
+            <div class="faq-item__body">Drain, acid-wash where needed, refill, and full chemical start-up to balance the new water.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need to be home during service visits?</summary>
+            <div class="faq-item__body">No — most of our customers aren't home. We just need gate access. We'll leave a service slip every visit.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How do I get started with service?</summary>
+            <div class="faq-item__body">Fill out the form below or call us at (352) 678-4100. We'll schedule a free on-site estimate within a few days.</div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       13. STILL HAVE QUESTIONS? — Free estimate form
+       ===================================================================== -->
+  <section class="section estimate" id="contact">
+    <div class="container center">
+      <p class="micro">Still have questions?</p>
+      <a href="#contact" class="btn btn--blue btn--pill">Contact Us</a>
+      <h2 class="h2-blue">Get Your Free Estimate</h2>
+      <p class="lead">Fill out the form below and our team will reach out within one business day with your custom quote.</p>
+
+      <form class="estimate-form" onsubmit="event.preventDefault(); alert('Form is a demo placeholder.');">
+        <div class="grid grid--2">
+          <label class="field"><span>Name</span><input type="text" name="name" required></label>
+          <label class="field"><span>Phone</span><input type="tel" name="phone" required></label>
+        </div>
+        <div class="grid grid--2">
+          <label class="field"><span>Email</span><input type="email" name="email" required></label>
+          <label class="field"><span>Service Needed</span>
+            <select name="service">
+              <option>Weekly Pool Service</option>
+              <option>Commercial Pool Service</option>
+              <option>Equipment Repair</option>
+              <option>Equipment Installation</option>
+              <option>Green To Clean</option>
+              <option>Other</option>
+            </select>
+          </label>
+        </div>
+        <label class="field"><span>Zip Code</span><input type="text" name="zip" inputmode="numeric"></label>
+
+        <fieldset class="radio-row">
+          <legend>Are You A New Customer?</legend>
+          <label><input type="radio" name="new-customer" value="yes" checked> Yes</label>
+          <label><input type="radio" name="new-customer" value="no"> No</label>
+        </fieldset>
+
+        <button type="submit" class="btn btn--blue">Submit</button>
+      </form>
+
+      <p class="estimate__phone">Or For Faster Response Call: <a href="tel:3526784100">(352) 678-4100</a></p>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       14. FOOTER
+       ===================================================================== -->
+  <footer class="footer" id="careers">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <a href="#" class="brand brand--footer">
+          <span class="brand__badge" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="48" height="48">
+              <circle cx="32" cy="32" r="30" fill="#F2862F"/>
+              <circle cx="44" cy="26" r="5" fill="#FFE3A3"/>
+              <path d="M0 44 Q16 36 32 44 T64 44 V64 H0 Z" fill="#0E4F8C"/>
+              <g stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round">
+                <path d="M20 44 L20 30"/><path d="M20 30 Q13 27 10 30"/><path d="M20 30 Q27 27 30 30"/><path d="M20 30 Q17 24 14 22"/><path d="M20 30 Q23 24 26 22"/>
+              </g>
+            </svg>
+          </span>
+          <span class="brand__wordmark">Just Beachy Pools</span>
+        </a>
+        <p class="footer__about">Family-owned residential pool service in Spring Hill, FL. We keep your pool crystal clear so you can spend more time enjoying it.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Leadership</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Articles & News</a></li>
+          <li><a href="#">Locations</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Email Us</a></li>
+          <li><a href="#">Help & FAQ</a></li>
+          <li><a href="#">Service Call</a></li>
+          <li><a href="#">Report a Problem</a></li>
+          <li><a href="#">Customer Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Connect With Us</h4>
+        <ul class="footer__connect">
+          <li><i class="fa-solid fa-location-dot"></i> Located in: Spring Hill, FL</li>
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:3526784100">(352) 678-4100</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:office@justbeachypools.com">office@justbeachypools.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__strip">
+      <div class="container footer__strip-inner">
+        <span>Pool Service Marketing by <a href="#">Pool Profits</a></span>
+        <span>Copyright © 2025 Just Beachy Pools, All rights reserved.</span>
+        <span><a href="#">Terms of Use</a> | <a href="#">Privacy Policy</a> | <a href="#">Cookie Policy</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       FLOATING WIDGETS
+       ===================================================================== -->
+  <aside class="rating-widget" id="ratingWidget" aria-label="Google rating">
+    <span class="rating-widget__g"><i class="fa-brands fa-google"></i></span>
+    <div class="rating-widget__body">
+      <div class="stars stars--sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i> <strong>4.3</strong></div>
+      <small>Based on 15 reviews</small>
+    </div>
+    <button class="rating-widget__close" id="ratingClose" aria-label="Dismiss">&times;</button>
+  </aside>
+
+  <aside class="recaptcha-badge" aria-label="reCAPTCHA">
+    <div class="recaptcha-badge__inner">
+      <i class="fa-solid fa-shield-halved"></i>
+      <div><strong>protected by</strong><br/><span>reCAPTCHA</span></div>
+    </div>
+    <div class="recaptcha-badge__links"><a href="#">Privacy</a> - <a href="#">Terms</a></div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
